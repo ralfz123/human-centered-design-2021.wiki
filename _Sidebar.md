@@ -1,4 +1,4 @@
-## Wiki
+## Testverslagen
 [Intro](https://github.com/ralfz123/human-centered-design-2021/wiki)
 
 - [Testverslag 1](https://github.com/ralfz123/human-centered-design-2021/wiki/Testverslag-1)
