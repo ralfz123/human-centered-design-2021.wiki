@@ -1,7 +1,6 @@
 ## Wiki
 [Intro](https://github.com/ralfz123/human-centered-design-2021/wiki)
 
-### Frontend Frameworks
-- [Testverslag 1]()
-- [Testverslag 2]()
-- [Testverslag 3]()
+- [Testverslag 1](https://github.com/ralfz123/human-centered-design-2021/wiki/Testverslag-1)
+- [Testverslag 2](https://github.com/ralfz123/human-centered-design-2021/wiki/Testverslag-2)
+- [Testverslag 3](https://github.com/ralfz123/human-centered-design-2021/wiki/Testverslag-3)
