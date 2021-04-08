@@ -1,19 +1,31 @@
 # Testverslag #1
 **Testpersoon: Darice**
-Onze test die we hadden voorbereid was de **closed captions**. Onze voorbereiding staat hieronder en de link van het testje staat [hier](https://ralfz123.github.io/human-centered-design-2021/test-1/).
+Onze test die we hadden voorbereid was de **closed captions**. Dat is hetgeen waarop ik wil focussen voor de eindopdracht. Ook heeft het andere team een test voorbereid. Daar zitten enige conclusies van de test in die bruikbaar kunnen zijn voor de eindopdracht.
+### Table of Contents
+- [Voorbereiding](#voorbereiding-1-|-closed-captions)
+- [Testresultaten](#testresultaten)
+- [Plan volgende week](#plan-volgende-week-(12/04))
 
-## Voorbereiding
-### Darice de Cuba | Closed Captions
-<img src="https://pbs.twimg.com/profile_images/1177901516889440257/VJHRWoWt_400x400.png" width="250px" style="border-radius:20px;box-shadow:0 0 5px black;">
+## Voorbereiding 1 |  Closed Captions
+### Desk research
+#### Darice de Cuba 
+<img src="https://pbs.twimg.com/profile_images/1177901516889440257/VJHRWoWt_400x400.png" width="250px">
 
-Darice de Cuba (35) is webdeveloper bij Profielen. Zij is geboren op Aruba en kwam in 2000 naar Nederland om aan de Hogeschool Utrecht communicatiesystemen te studeren. Darice is laat-doof.
-Concept ideeën
-Emotiemeter door middel van een cirkel die groeit en krimpt
-Illustraties bij closed captions om emotie in tekst te kunnen aantonen
-Refereren aan dingen die ze nog kent van toen ze nog wel kon horen.
-Web Audio API die meet hoe hard het geluid van een filmpje is die vervolgens de grootte/kleur of lettertype aanpast van de subtitels.
+Darice de Cuba (39) is webdeveloper bij Profielen. Een webdeveloper die met wordpress, SQL, PHP, CSS bekend is. Ze focust zich op accessibility en inclusive design. Zij is geboren op Aruba en kwam in 2000 toen ze 19 jaar was naar Nederland om aan de Hogeschool Utrecht communicatiesystemen te studeren. Darice is laat-doof geworden op haar 26e. Het viel eerst niet op, maar het werd slechter en slechter. Op de middelbare school had ze een gehoorapparaat en ging ze voor in de klaszitten. 
 
-#### Vragen tijdens test:
+Het was allemaal moeilijk; veel zelf studie, ziek worden en daardoor medicijnen gebruiken die haar alleen maar dover maakte.
+Gelukkig heeft ze nu een schrijftolk en is haar gebarentaal het Nederlands.
+
+#### Aannames
+- Ze bediend haar computer op dezelfde manier zoals wij dat doen
+- Emotie/Toon halen uit captions is lastig
+- Volume halen uit captions is onmogelijk
+- Ze kan liplezen maar geen vloeiend gebarentaal
+## Testresultaten
+### Voorbereide vragen
+<details>
+    <summary>Klap uit om de vragen + antwoorden te zien</summary>
+
 - Gebruik jij ondersteunende software om iets te genereren?
 > Captions genereren als die niet bestaan? Doof persoon ondertitels maken,
 je kan niet verwachten dat ze deze maken. Dus het moet dus door de
@@ -56,56 +68,63 @@ mood is belangrijk.
 > veranderd van smaak als je doof wordt.
 
 - Op welke leeftijd bent u uw gehoor verloren?
-> x
+> 26 jaar
 
-- Kun je liplezen, JA:  Engels, Nederland, Spaans, Papiamento 
+- Wat voor interactie zou je fijn vinden als je de transcriptie leest?
+>ze hebben het over een boek of website dat ze dan dit in de tekst zelf verwerken ipv als boekwerk aanhet einde, wellicht cover laten zien in de text. footprints, link als text in de transcript. voordeel hiervan alles wat vernoemd word erin kan verwerken. alles wat benoemd word in transcript
+
+<!-- - Kun je liplezen, JA:  Engels, Nederland, Spaans, Papiamento 
 - Let je in films meer op iemands lippen of op de closed captions?
-- Let je in films/tv/video’s meer op gezichtsuitdrukking?
+- Let je in films/tv/video’s meer op gezichtsuitdrukking? -->
 
-#### Aannames
-- Ze bediend haar computer op dezelfde manier zoals wij dat doen
-- Emotie/Toon halen uit captions is lastig
-- Volume halen uit captions is onmogelijk
-- Ze kan liplezen maar geen vloeiend gebarentaal
+</details>
 
-#### Testen
-Voorbeelden lettertypes / kleuren
-Kort film fragment met kleur en tekst grootte
+### Testen
+We willen testen welk emotie/gedachte de verschillende lettertypes bij Darice opkomt. Hieronder is een overzicht daarvan te zien.
 
-
-#### Testresultaten
-We lieten Darice zeggen wat zij ervaarde bij elk font of waar zij dan aan moest denken.
-
-1. basis
-2. Suske wiske
-3. ✅Design app
-4. Kritiekst stand op Facebook?
-5. Reclame pindakaas voor kleine kinderen
-6. Monster drank - red bull maar monster is heavy
-7. Volkskrant, serif, denkt aan nieuws
-8. Laatste is voor kinder?
+[Live demo](https://ralfz123.github.io/human-centered-design-2021/test-1/)
 
 <img src="img/test1/font-list.png" width="500px">
 
+Ook laten we een kort film fragment zien (GIF) met tekst daaroverheen. We vragen haar wat ze hiervan vindt.
 
-### Aantekeningen tijdens het kennismakingsgesprek:
-#### Wie is Darice?
-Wie is Darice
-39 jaar oud, doof maar niet altijd laat-doof, viel eerst niet op, werd slechter en
-slechter, middelbare school: hoor apparaat, voor zitten in klas. studeren in
-Nederland op der 19e.
-werd moeilijker, praktisch was, veel zelf studie
-werd ziek, medicijnen gebruiken nadeel van dat was dat ze volledig doof werd
-geworden
-schrijftolk, dovenschool, Nederlands niet moedertaal maar gebarentaal, doof met
-hoofdletter D
-product maken voor jou, later niet 1 persoon maar een karakteristiek. Het is een
-individueel.
-is een FED, met wordpress, SQL, PHP, CSS. wilt focussen op accessibility en
-inclusive design
+Darice heeft de volgende gevoelens/emoties/gedachtes bij de verschillende genummerde lettertypes;
 
+1. _**Dancing Script**_ - Ik denk aan basisschool
+2. _**Bangers**_ - Suske en Wiske
+3. _**Poiret One**_ - Roept "design" van een app (voorkeur voor deze) op
+4. _**Rock Salt**_ - denken, Die vervelende dingen op facebook?
+5. _**Barriecito**_ - Pindakaas reclame voor kleine kinderen
+6. _**Creepster**_ - Monster energy drank - red bull maar monster is heavy
+7. _**Rufina**_ - Volkskrant, want bij serif denk ik aan nieuws
+8. _**ZCOOL KuaiLe**_ - Niet serieus nemen
+9. _**Londrina Sketch**_ - Kleurplaat voor kinderen
 
-### conclusies naar aanleiding van test + geleerd
+#### Voorkeur van Darice over lettertype:
+Darice gaat voor serif lettertype, want dat is serieuzer.
+
+Over het GIF voorbeeld:
+Gekozen lettertype nee, voor de sans-serif, gewoon behouden,
+unnatural in zelfde font andere kleur + grootte eigenlijk minimalistisch nadenken.
+#### Ideeën voor de eindopdracht
+- Emotiemeter door middel van een cirkel die groeit en krimpt
+- Illustraties bij closed captions om emotie in tekst te kunnen aantonen
+- Refereren aan dingen die ze nog kent van toen ze nog wel kon horen.
+- Web Audio API die meet hoe hard het geluid van een filmpje is die vervolgens de grootte/kleur of lettertype aanpast van de subtitels.
+
+Het 1e idee voorgelegd:
+1. Emotie meter, met een cirkel die krimpt en groeit en kleur  veranderd, om de mood aan te voelen.
+> Ze begrijpt wat er wordt bedoelt, maar ze denkt toch dat er beter geëxperimenteerd kan worden met emoticons/emojis achter/boven/naast de tekst. Misschien aan het eind van de zin van de persoon die praat. Een combinatie van tekst en emoticons. Daarbij wel nadenken van je bestande transcript wilt gebruiken of niet.
+
+### Conclusies test (+ wat heb ik geleerd)
+#### Closed caption
+lorem
+tekst minimaal 600px breed. Kleur en font interessant.
+
+#### Podcasts
+Het andere team had ook een test voorbereid. Zij hadden dit gedaan met het testen van verschillende kleuren in tekst en groottes van tekst. Ook gingen zij de aanwezigheid en afwezigheid van profielfoto's bij tekst testen. De demo is [hier](https://nathanneelis.github.io/human-centered-design-2021/font-emotion/font-emotion.html) te vinden.
+
+Een aantal conclusies die misschien bruikbaar zijn voor mij voor de eindopdracht
 
 ## Plan volgende week (12/04)
 #### Dit wil ik uit gaan werken:
@@ -114,6 +133,8 @@ inclusive design
 - emoji achter elke zin
 - Indicatie van emotie ernaast
 - Tekst wordt opgegloeid wanneer emotie heftig is
+
+Al mijn stappen die ik maak vòòr de tweede test, staat in de voorbereiding van test 2 ([hier]()).
 
 #### Schetsen:
 lorem
