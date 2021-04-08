@@ -1,10 +1,11 @@
 # Testverslag #1
-**Testpersoon: Darice**
-Onze test die we hadden voorbereid was de **closed captions**. Dat is hetgeen waarop ik wil focussen voor de eindopdracht. Ook heeft het andere team een test voorbereid. Daar zitten enige conclusies van de test in die bruikbaar kunnen zijn voor de eindopdracht.
+**Testpersoon: Darice**   
+Onze test die we hadden voorbereid was de **Closed Captions**. Dat is hetgeen waarop ik wil focussen voor de eindopdracht. Ook heeft het andere team een test voorbereid. Daar zitten enige conclusies van de test in die bruikbaar kunnen zijn voor de eindopdracht.
+
 ### Table of Contents
-- [Voorbereiding](#voorbereiding-1-|-closed-captions)
+- [Voorbereiding](#voorbereiding-1---closed-captions)
 - [Testresultaten](#testresultaten)
-- [Plan volgende week](#plan-volgende-week-(12/04))
+- [Plan volgende week](#plan-volgende-week-1204)
 
 ## Voorbereiding 1 |  Closed Captions
 ### Desk research
@@ -16,11 +17,19 @@ Darice de Cuba (39) is webdeveloper bij Profielen. Een webdeveloper die met word
 Het was allemaal moeilijk; veel zelf studie, ziek worden en daardoor medicijnen gebruiken die haar alleen maar dover maakte.
 Gelukkig heeft ze nu een schrijftolk en is haar gebarentaal het Nederlands.
 
-#### Aannames
+### Aannames
 - Ze bediend haar computer op dezelfde manier zoals wij dat doen
 - Emotie/Toon halen uit captions is lastig
 - Volume halen uit captions is onmogelijk
 - Ze kan liplezen maar geen vloeiend gebarentaal
+
+### Product
+Het product dat wij testen zijn verschillende lettertypen en wij willen Darice vragen haar emotie/gedachte uit te leggen bij elk lettertype.
+[Live demo Closed Captions](https://ralfz123.github.io/human-centered-design-2021/test-1/)
+
+<img src="img/test1/font-list.png" width="500px">
+
+Ook laten we een kort film fragment zien (GIF) met tekst daaroverheen. We vragen haar wat ze hiervan vindt.
 ## Testresultaten
 ### Voorbereide vragen
 <details>
@@ -82,17 +91,13 @@ mood is belangrijk.
 ### Testen
 We willen testen welk emotie/gedachte de verschillende lettertypes bij Darice opkomt. Hieronder is een overzicht daarvan te zien.
 
-[Live demo](https://ralfz123.github.io/human-centered-design-2021/test-1/)
-
 <img src="img/test1/font-list.png" width="500px">
-
-Ook laten we een kort film fragment zien (GIF) met tekst daaroverheen. We vragen haar wat ze hiervan vindt.
 
 Darice heeft de volgende gevoelens/emoties/gedachtes bij de verschillende genummerde lettertypes;
 
 1. _**Dancing Script**_ - Ik denk aan basisschool
 2. _**Bangers**_ - Suske en Wiske
-3. _**Poiret One**_ - Roept "design" van een app (voorkeur voor deze) op
+3. _**Poiret One**_ - Roept "design" van een app op
 4. _**Rock Salt**_ - denken, Die vervelende dingen op facebook?
 5. _**Barriecito**_ - Pindakaas reclame voor kleine kinderen
 6. _**Creepster**_ - Monster energy drank - red bull maar monster is heavy
@@ -100,43 +105,59 @@ Darice heeft de volgende gevoelens/emoties/gedachtes bij de verschillende genumm
 8. _**ZCOOL KuaiLe**_ - Niet serieus nemen
 9. _**Londrina Sketch**_ - Kleurplaat voor kinderen
 
-#### Voorkeur van Darice over lettertype:
-Darice gaat voor serif lettertype, want dat is serieuzer.
+**Voorkeur van Darice over lettertype:** Darice gaat voor serif lettertype, want dat is serieuzer. Poiret One is ook mooi font.
 
-Over het GIF voorbeeld:
-Gekozen lettertype nee, voor de sans-serif, gewoon behouden,
-unnatural in zelfde font andere kleur + grootte eigenlijk minimalistisch nadenken.
+**GIF voorbeeld:** Gekozen lettertype nee, voor de sans-serif, gewoon behouden, unnatural in zelfde font andere kleur + grootte eigenlijk minimalistisch nadenken.
 #### Ideeën voor de eindopdracht
 - Emotiemeter door middel van een cirkel die groeit en krimpt
 - Illustraties bij closed captions om emotie in tekst te kunnen aantonen
 - Refereren aan dingen die ze nog kent van toen ze nog wel kon horen.
 - Web Audio API die meet hoe hard het geluid van een filmpje is die vervolgens de grootte/kleur of lettertype aanpast van de subtitels.
 
-Het 1e idee voorgelegd:
+**Het 1e idee voorgelegd:**   
+
 1. Emotie meter, met een cirkel die krimpt en groeit en kleur  veranderd, om de mood aan te voelen.
 > Ze begrijpt wat er wordt bedoelt, maar ze denkt toch dat er beter geëxperimenteerd kan worden met emoticons/emojis achter/boven/naast de tekst. Misschien aan het eind van de zin van de persoon die praat. Een combinatie van tekst en emoticons. Daarbij wel nadenken van je bestande transcript wilt gebruiken of niet.
 
-### Conclusies test (+ wat heb ik geleerd)
-#### Closed caption
-lorem
-tekst minimaal 600px breed. Kleur en font interessant.
+### Conclusies test
+
+Allereerst zijn er wel een aantal dingen die ik heb geleerd van deze test, namelijk:
+- Ze praat erg vlot en aan het begin moest ik goed luisteren wat ze precies zei
+- Ze gebruikt altijd captions in YouTube. Als die er niet zijn is het een 100% ontoegankelijk
+- Ze is dol op de serie Friends (steun goed op beeld en transcript)
+
+
+#### Closed Captions
+- Kleur en font interessant
+- Breedte van tekstblok (tekstlengte) moet ideaal 65 karakters breed zijn (600px)
+- Lettertype moet **serif** zijn, want dat is serieus en daar houd ik van. Een keuze uit:
+    - Poiret One
+    - Rufina
+- Netflix en TED werkt goed met Closed Captions
+- Leest liever nieuws dan kijken
+- Visual en mood zijn belangrijk
+
 
 #### Podcasts
 Het andere team had ook een test voorbereid. Zij hadden dit gedaan met het testen van verschillende kleuren in tekst en groottes van tekst. Ook gingen zij de aanwezigheid en afwezigheid van profielfoto's bij tekst testen. De demo is [hier](https://nathanneelis.github.io/human-centered-design-2021/font-emotion/font-emotion.html) te vinden.
 
-Een aantal conclusies die misschien bruikbaar zijn voor mij voor de eindopdracht
+Een aantal conclusies die misschien bruikbaar zijn voor mij voor de eindopdracht:
+- Darkmode erg fijn
+- Opties in een design om iets te laten zien of weg te laten, zo kan de user het altijd zelf bepalen
+- Steun vanuit het visuele (actuers, emojis) is erg sterk
+- Lettergrootte 22px, 33px interlinie
+
 
 ## Plan volgende week (12/04)
-#### Dit wil ik uit gaan werken:
-- een cirkel met gloei
+#### Conceptideeën
+Door deze test heb ik al een paar ideeën in een rijtje gezet:
+- een cirkel met gloei die krimpt en groeit door emotie
 - een video die boxshadow met glow als emotie heeft
-- emoji achter elke zin
-- Indicatie van emotie ernaast
-- Tekst wordt opgegloeid wanneer emotie heftig is
+- emoji achter elke zin plaatsen die emotie van de gezegde zin vertoont
+- Indicatie van emotie naast de tekst in de vorm van emoticon/emoji/illustratie/animatie
+- Tekst gloeit op wanneer emotie heftig is en wordt minder als het minder heftig is.
 
-Al mijn stappen die ik maak vòòr de tweede test, staat in de voorbereiding van test 2 ([hier]()).
+Al mijn stappen die ik maak vòòr de tweede test staat in de voorbereiding van test 2 ([hier](https://github.com/ralfz123/human-centered-design-2021/wiki/Testverslag-2)).
 
-#### Schetsen:
-lorem
-
-Code breakdown
+##### Testen
+Ik ga eerst mijn concept uitleggen met voorafgaand nog een aantal vragen als ik die nog heb. Dan zal Darice het product gaan gebruiken. Ik ga dan erg letten op haar gezichtsuitdrukkingen en ik vraag haar steeds hardop na te denken wat zij doet. Ook vraag ik wat zij steeds verwacht.
