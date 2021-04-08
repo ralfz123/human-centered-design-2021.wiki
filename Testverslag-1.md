@@ -151,11 +151,27 @@ Een aantal conclusies die misschien bruikbaar zijn voor mij voor de eindopdracht
 ## Plan volgende week (12/04)
 #### Conceptideeën
 Door deze test heb ik al een paar ideeën in een rijtje gezet:
-- een cirkel met gloei die krimpt en groeit door emotie
-- een video die boxshadow met glow als emotie heeft
-- emoji achter elke zin plaatsen die emotie van de gezegde zin vertoont
-- Indicatie van emotie naast de tekst in de vorm van emoticon/emoji/illustratie/animatie
-- Tekst gloeit op wanneer emotie heftig is en wordt minder als het minder heftig is.
+1. een cirkel met gloei die krimpt en groeit door emotie
+2. een video die boxshadow met glow als emotie heeft
+3. emoji achter elke zin plaatsen die emotie van de gezegde zin vertoont
+4. Indicatie van emotie naast de tekst in de vorm van emoticon/emoji/illustratie/animatie
+5. Tekst gloeit op wanneer emotie heftig is en wordt minder als het minder heftig is.
+6. Maak een icoon waaraan zij herinnerd wordt
+7. Interface zo persoonlijk mogelijk maken (hobby attributen, interesses)
+
+#### Schetsen bij ideeën
+##### 1.
+<img src="img/concept/circle-1.jpg" width="300px">
+<img src="img/concept/circle-2.jpg" width="300px">
+
+##### 2.
+<img src="img/concept/glow.jpg" width="300px">
+
+##### 3.
+<img src="img/concept/emoji.jpg" width="300px">
+
+##### 4.
+<img src="img/concept/face.jpg" width="300px">
 
 Al mijn stappen die ik maak vòòr de tweede test staat in de voorbereiding van test 2 ([hier](https://github.com/ralfz123/human-centered-design-2021/wiki/Testverslag-2)).
 
