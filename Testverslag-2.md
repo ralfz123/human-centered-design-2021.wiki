@@ -58,6 +58,7 @@ Vragen voor tijdens de test:
 ### Product
 screenshot
 Dit wil ik testen: schets + uitleg
+[live demo](https://ralfz123.github.io/human-centered-design-2021/test-2/index.html)
 
 ## Testresultaten
 wat kwam er uit elke vraag bij elke feature?
