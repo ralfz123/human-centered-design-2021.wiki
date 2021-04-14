@@ -20,6 +20,8 @@ Ik heb mailcontact gehad met Darice en daaruit heb ik enige informatie kunnen ve
 
 Darice is een persoon die kleuren niet in verband brengt met emoties, alleen bij neutraal. Darice is iemand die rationeel/logica gericht is.
 
+Tevens houdt Darice ook van de serie Friends.
+
 ## Product
 Hetgeen wat ik wil testen is de emotie/het gevoel wat zij verwacht te zien bij een stukje tekst. Hierbij let ik op de voorwerpen/dingen die zij genoemd heeft in het interview. Op basis daarvan heb ik een aantal zinnen gemaakt.
  <img>
