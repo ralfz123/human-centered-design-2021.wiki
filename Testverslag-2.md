@@ -2,6 +2,34 @@
 **Testpersoon: Darice**   
 Ik heb dit dit dit gedaan en dit wil ik testen (kort uitleggen).
 
+## Deskresearch
+Ik heb mailcontact gehad met Darice en daaruit heb ik enige informatie kunnen verkrijgen. Namelijk
+
+| Emotie | Associatie  | 
+|--------|-------------|
+| Verdrietig  | Corona pandemie  |   
+| Enthousiast  | Boek/fotografie/strand  |   
+| Boos  | Validisme   |
+| Verward | Rubik's Cube |
+| Neutraal  | Grijs   |
+| Blij  | Natuur  |
+| Bang  | Ziekenhuis   |
+| Verbaas/verrast  | Verpakt cadeau |
+| Romantisch  | Bloemen   |
+| Ongemak  | Massa mensen   |
+
+Darice is een persoon die kleuren niet in verband brengt met emoties, alleen bij neutraal. Darice is iemand die rationeel/logica gericht is.
+
+## Product
+Hetgeen wat ik wil testen is de emotie/het gevoel wat zij verwacht te zien bij een stukje tekst. Hierbij let ik op de voorwerpen/dingen die zij genoemd heeft in het interview. Op basis daarvan heb ik een aantal zinnen gemaakt.
+ <img>
+
+Testvragen:
+1. Welk gevoel/emotie heb je bij elke zin?
+2. Mis je wat?
+3. Wat is er onduidelijk?
+
+
 ## Proces
 <details>
     <summary>Klap open om het proces te zien</summary>
