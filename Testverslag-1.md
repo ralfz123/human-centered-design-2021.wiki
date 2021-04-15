@@ -161,17 +161,17 @@ Door deze test heb ik al een paar ideeën in een rijtje gezet:
 
 #### Schetsen bij ideeën
 ##### 1.
-<img src="img/concept/circle-1.jpg" width="300px">
-<img src="img/concept/circle-2.jpg" width="300px">
+<img src="img/test1/concept/circle-1.jpg" width="300px">
+<img src="img/test1/concept/circle-2.jpg" width="300px">
 
 ##### 2.
-<img src="img/concept/glow.jpg" width="300px">
+<img src="img/test1/concept/glow.JPG" width="300px">
 
 ##### 3.
-<img src="img/concept/emoji.jpg" width="300px">
+<img src="img/test1/concept/emoji.JPG" width="300px">
 
 ##### 4.
-<img src="img/concept/face.jpg" width="300px">
+<img src="img/test1/concept/face.jpg" width="300px">
 
 Al mijn stappen die ik maak vòòr de tweede test staat in de voorbereiding van test 2 ([hier](https://github.com/ralfz123/human-centered-design-2021/wiki/Testverslag-2)).
 

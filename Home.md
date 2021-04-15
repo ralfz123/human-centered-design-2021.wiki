@@ -1,4 +1,4 @@
-Welcome to the human-centered-design-2021 wiki!
+Welkom op de Human Centered Design-2021 wiki!
 
-Ik leg hier testverslagen uit
+Hierin staan alle testverslagen en iteratieslagen vermeld. Veel leesplezier :wink:
 
