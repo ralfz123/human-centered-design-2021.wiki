@@ -1,4 +1,4 @@
->Ontwerpen voor een doof persoon die op latere leeftijd doof is geworden.
+>Ontwerpen voor een doof persoon die op latere leeftijd doof is geworden :ear: :x:
 
 _Welkom op de Human Centered Design-2021 wiki!_
 
