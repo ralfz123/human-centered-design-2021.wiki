@@ -191,14 +191,14 @@ Closed captions TEKST - nadruk op vette tekst
 CC Sound - animeer/visualiseer
 
 ### Schetsen ideeën
-Als er nadruk op een wordt ligt, dan wordt de tekst dikker. 
 
 <img src="img/test2/concept/boldText.JPG" width="400px" />
+Als er nadruk op een wordt ligt, dan wordt de tekst dikker. 
 
-Bij muziek komt er een visualisatie over de video zodat je ziet dat het sound is. 
 
 <img src="img/test2/concept/muziek.JPG" width="400px" />
+Bij muziek komt er een visualisatie over de video zodat je ziet dat het sound is. 
 
-De equalizer geeft de toonhoogte van het geluid aan. Bijvoorbeeld als er iemand op deur klopt of een bal stuitert op de grond.  
 
 <img src="img/test2/concept/audio.JPG" width="400px" />
+De equalizer geeft de toonhoogte van het geluid aan. Bijvoorbeeld als er iemand op deur klopt of een bal stuitert op de grond.  
