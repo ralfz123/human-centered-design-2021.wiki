@@ -200,12 +200,17 @@ Als er nadruk op een wordt ligt, dan wordt de tekst dikker.
 
 <div>
 <img src="img/test2/concept/muziek.JPG" width="400px" />  
+<img src="img/test2/concept/muziek-midfi.png" width="400px" />  
 
 Bij muziek komt er een visualisatie over de video zodat je ziet dat het sound is. 
 </div>
 
 <div>
 <img src="img/test2/concept/audio.JPG" width="400px" />  
+<img src="img/test2/concept/audio-midfi.png" width="400px" />  
 
 De equalizer geeft de toonhoogte van het geluid aan. Bijvoorbeeld als er iemand op deur klopt of een bal stuitert op de grond.  
 </div>
+
+
+
