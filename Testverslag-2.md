@@ -168,7 +168,8 @@ Closed Captions
 
 Na deze test ben ik er wel achterkomen dat Darice heel veel verstand heeft van Accesibility en UI Design. Bovendien heeft zij zelf bij bepaalde concepten helemaal voor ogen wat zij wil zien, zodat het voor mij als ontwerper moeilijk wordt om daar nog vanaf te wijken, omdat het wel haar verlangens zijn.
 
-Hoewel Darice een paar illustraties herkende en handig vond in mijn concept, was dit volgens mij niet echt een succes. Overigens zag ik bij de anderen die een wat normalere vorm hadden, dat Darice wat comfortabeler mee was. Ook heb ik nog een aantal dingen wat handig is om mee te nemen in het concept:
+Hoewel Darice een paar illustraties herkende en handig vond in mijn concept (prioritise identity ), was dit volgens mij niet echt een succes. Overigens zag ik bij de anderen die een wat normalere vorm hadden, dat Darice wat comfortabeler mee was. Ook heb ik nog een aantal dingen wat handig is om mee te nemen in het concept:
+
 
 - Darkmode zelf aan/uit kunnen zetten is een pre
 - Illustratie achter de tekst is mooi
