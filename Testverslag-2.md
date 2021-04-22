@@ -80,8 +80,7 @@ De feedback die Darice gaf over elk stukje afbeelding + CC staat hieronder:
 _Ik vind je concept te abstract, maar ik ben wel benieuwd wat het gaat worden!_ Aldus Darice.
 
 <details>
-<summary>Handige aantekeningen tijdems testmoment van groep Darice</summary>
-Handige aantekening van andere tests:
+<summary>Handige aantekeningen tijdens testmoment van groep Darice</summary>
 1. Stan
 - Ze vond het goed om emotie per zin or per paragraaf te hebben, als ook echt de hele zin of de hele paragraaf op die manier is uitgesproken.
 - Ze wil niet dat er dingen bijgehaald worden die niet in het echt zijn gebeurd
@@ -145,7 +144,7 @@ Handige aantekening van andere tests:
 1. Toon wordt benaddrukt, duidelijk!
 1. het is al duildelijk wat er hier wordt bedoeld. Dus CC + illustratie mogen weg
 
-1. Merlijn
+9. Merlijn
 
 - teksten groter maken
 - emoji moet gelijk staan aan emotie van hele tekstblok. Anders 2 emoties erbij
@@ -213,5 +212,4 @@ Bij muziek komt er een visualisatie over de video zodat je ziet dat het sound is
 De equalizer geeft de toonhoogte van het geluid aan. Bijvoorbeeld als er iemand op deur klopt of een bal stuitert op de grond.  
 </div>
 
-
-
+_[Lees hier](https://github.com/ralfz123/human-centered-design-2021/wiki/Testverslag-3#proces) hoe ik dit heb aangepakt_

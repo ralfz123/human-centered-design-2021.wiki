@@ -177,3 +177,5 @@ Al mijn stappen die ik maak vòòr de tweede test staat in de voorbereiding van 
 
 ##### Testen
 Ik ga eerst mijn concept uitleggen met voorafgaand nog een aantal vragen als ik die nog heb. Dan zal Darice het product gaan gebruiken. Ik ga dan erg letten op haar gezichtsuitdrukkingen en ik vraag haar steeds hardop na te denken wat zij doet. Ook vraag ik wat zij steeds verwacht.
+
+_[Lees hier](https://github.com/ralfz123/human-centered-design-2021/wiki/Testverslag-2#proces) hoe ik dit heb aangepakt_
