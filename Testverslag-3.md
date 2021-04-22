@@ -1,16 +1,21 @@
 # Testverslag #3
 
 ### Table of Contents
-
 - [Proces](#proces)
 - [Voorbereiding](#voorbereiding)
 - [Testresultaten](#testresultaten)
+- [Conclusies](#conclusies)
 - [Plan volgende week (final)](#plan-volgende-week-2604-final)
 
 ## Proces
+zei ik om te doen:    
 Closed captions TEKST - nadruk op vette tekst
 CC Sound - animeer/visualiseer
 
+wat ik gedaan heb:  
+Ik heb de schetsen ([zie hier](#proces-product)) mid-fi uitgewerkt. Check hieronder. Ik heb me gefocust op (1) Nadruk van woorden, (2) Geluiden, (3) Muziek en (4) Equalizer.
+
+Extra:  
 - Prioritse identity --> Ze had de images niet verwacht
 - Fragmenten om te testen
 
@@ -30,11 +35,21 @@ Keuze van:
 
 :arrow_right: [Live Figma demo](https://www.figma.com/proto/17oJKAootqDoKZagm2P5j3/Test-%231-vs-Adobe?page-id=0%3A1&node-id=110%3A1&viewport=30%2C211%2C0.052358437329530716&scaling=contain)
 
+#### (1) Nadruk van woorden
+<img src="img/test3/nadruk/1.png" width="500px" />
+
+#### (2) Geluiden
+<img src="img/test3/sound/1.png" width="500px" />
+
+#### (3) Muziek
+<img src="img/test3/muziek/1.png" width="500px" />
+
+#### (4) Equalizer
+<img src="img/test3/eq/1.png" width="300px" />
+
 Ik ga niet alles wat ik getest heb laten zien, alleen wat Darice erg prettig vond en waarom. Hierdoor kan ik doorgaan met wat ik had gemaakt en daarop itereren met de feedback van mijn test en die van de andere studenten.
 
-<!-- Hetgeen wat ik wil testen is de emotie/het gevoel wat zij verwacht te zien bij een stukje tekst. Hierbij let ik op de voorwerpen/dingen die zij genoemd heeft in het interview. Op basis daarvan heb ik een aantal zinnen gemaakt. Je ziet steeds een stilstaand beeld van een film/serie en daaronder staat de Closed Caption. Naast de CC staat een illustratie van het gevoel dat er in de film speelt en wat Darice heeft als associatie met dat gevoel.
-
-Ik ben benieuwd of deze illustratie ertoe doet om het gevoel te benadrukken van de film en of dit een toevoeging is voor Darice. -->
+Hetgeen wat ik wil testen is...
 
 ### Screenshots van het product
 xxx
@@ -130,16 +145,33 @@ Bij deze test wil ik erachter komen of Darice...
 
 
 ***INZICHT:***
-- Sound over muziek heen. Hoe visualize?
-- Stilte verwerken. nee., wnat ze ziet, en dan wil ze niks onteovings hebben. Discussie noteren.
+- Sound over muziek heen. Hoe visualiseren?
+- Stilte verwerken. nee., wnat ze ziet, en dan wil ze niks onteovings hebben. **Discussie noteren**
 - gaat volgens richtlijnen, UI guidelines, en daarom is het "goed".
 conclusie: kleuren werken dus toch niet.
-- Verschil tussen dit en dit, dan uiteindelijk ***DIT***
+- Verschil tussen dit en dit, dan uiteindelijk _DIT_
 - eigen ingeving ook goed --> goed kijken naar hoe ze bij andere reageerde. --> zelf keuze maken
+- lorem (van andere tests?)
 
 ### Conclusies
+Darice houdt erg van minimalistisch design. Less is more is dan ook een principe waar zij volledig achter staat. Daardoor is het moeilijk om af te wijken van haar verwachtingen en verlangens als gebruiker. Het principe **Ignore conventions** valt hier dan ook niet na te leven, hoe vaak ik dat ook geprobeerd heb. Darice heeft bepaalde verwachtingen en ik vind dat je daar als ontwerper alles aan moet doen en alles aanreiken wat betreft dat niet in haar verwachtingen valt. Als dit getest is en het werkt ècht niet, dan kun je er inderdaad voor kiezen om voor haar smaak te gaan. Dat is wat je noemt ***Tailor Made***, als je het mij vraagt.
+
+Door de goede feedback die Darice gaf bij mijn test, maar ook bij de andere tests, ben ik op een aantal punten komen die van belang zijn voor het eindproduct, namelijk:
+
+- Tekst moet bij elkaar staan
+(- Dark mode, vorige keer)
+- Geen visualisatie weergeven wanneer ze ziet wat er daadwerkelijk gebeurt (zoals een high-five)
+-loremmm
+1
+2. schetsen!
+3. documentenr menign/fb verwerkt
+4. Aan de slag met VTT maken en editten
+5. Video maken in iMovie en inladen in browser html
+
+
 
 #### Ideeën
+- 
 
 ## Plan volgende week (26/04) - Final
 Dit ga ik doen:
