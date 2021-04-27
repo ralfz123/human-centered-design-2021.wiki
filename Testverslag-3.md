@@ -135,19 +135,25 @@ Door de goede feedback die Darice gaf bij mijn test, maar ook bij de andere test
 (5. Video maken in iMovie en inladen in browser html)
 
 #### Ideeën
-1. nadruk
-2. sound
-3. muziek --> de muzikenootjes van boven naar beneden of weglaten; voegen weinig toe. noot staat er al (rechtsonder).
+##### 1. nadruk
+Ze vond het erg fijn dat de spreker een kleur heeft en dat de nadruk van harde woorden vetgedrukt is. Dit laat ik dus zo.
+##### 2. sound
+Ze vond het lekker duidelijk om alleen de tekst van wat er gebeurt qua geluid weer te geven. Dus ik ga hier niks meer aan doen.
+
+##### 3. muziek
+--> de muzikenootjes van boven naar beneden of weglaten; voegen weinig toe. noot staat er al (rechtsonder).
 --> wanneer er tekst en sound bij komt. Dus de CC van het liedje naar rechts. Dan de CC vd tekst gwn als altijd in het midden en sound komt dan ook gwn bij de tekst. Dat is het meest makkelijk lezen, vind Darice. Zie schets
 
 <img src="img/test3/new-music.JPG" width="500px" />
-4. eq
+
+##### 4. eq
+Zo laten, ze was hier super tevreden mee.
 
 ## Plan volgende week (26/04) - Final
 Dit ga ik doen:
 - De laatste ideeën verwerken
 - Het prototype bouwen ahdv WebVTT
 
-### Schetsen ideeën
+<!-- ### Schetsen ideeën -->
 
 <!-- _[Lees hier](https://github.com/ralfz123/human-centered-design-2021/wiki/Final#proces) hoe ik dit heb aangepakt_ -->
