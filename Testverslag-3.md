@@ -2,39 +2,25 @@
 
 ### Table of Contents
 - [Proces](#proces)
-- [Voorbereiding](#voorbereiding)
+- [Voorbereiding](#voorbereiding-test)
 - [Testresultaten](#testresultaten)
 - [Conclusies](#conclusies)
 - [Plan volgende week (final)](#plan-volgende-week-2604-final)
 
 ## Proces
-zei ik om te doen:    
-Closed captions TEKST - nadruk op vette tekst
-CC Sound - animeer/visualiseer
+### Ik wilde in test 3 dit gaan testen:
+- Closed Captions tekst - nadruk op hard uitgesproken tekst
+- Closed Captions Sound - animeer/visualiseer
 
-wat ik gedaan heb:  
-Ik heb de schetsen ([zie hier](#proces-product)) mid-fi uitgewerkt. Check hieronder. Ik heb me gefocust op (1) Nadruk van woorden, (2) Geluiden, (3) Muziek en (4) Equalizer.
+### Wat ik gedaan heb:  
+Ik heb de schetsen ([zie hier](#proces-product)) mid-fi uitgewerkt. Ik heb me gefocust op (1) Nadruk van woorden, (2) Geluiden, (3) Muziek en (4) Equalizer. Hiervoor heb ik goed gekeken naar de vorige tests en deze feedback verwerkt in deze schermen. Ik moet er wel bij zetten dat dit dé schermen zijn die Darice als voorkeur had na test 3. Ik had namelijk nog meer schermen per onderdeel, maar die kan je zien in het prototype voor de test ([zie hier](https://www.figma.com/proto/17oJKAootqDoKZagm2P5j3/Test-%231-vs-Adobe?page-id=0%3A1&node-id=110%3A1&viewport=30%2C211%2C0.052358437329530716&scaling=contain)).
 
-Extra:  
-- Prioritse identity --> Ze had de images niet verwacht
-- Fragmenten om te testen
-
-## Verwerkt
-- Color:
-- Emotie:
-- Visualisatie: 
-
-wat wil ik testen:
-Keuze van:
-- nadruk harde woorden
-- sound
-- Music
-- equalizer
 
 ### Proces - Product
 
 :arrow_right: [Live Figma demo](https://www.figma.com/proto/17oJKAootqDoKZagm2P5j3/Test-%231-vs-Adobe?page-id=0%3A1&node-id=110%3A1&viewport=30%2C211%2C0.052358437329530716&scaling=contain)
 
+### Screenshots van het product
 #### (1) Nadruk van woorden
 <img src="img/test3/nadruk/1.png" width="500px" />
 
@@ -49,43 +35,23 @@ Keuze van:
 
 Ik ga niet alles wat ik getest heb laten zien, alleen wat Darice erg prettig vond en waarom. Hierdoor kan ik doorgaan met wat ik had gemaakt en daarop itereren met de feedback van mijn test en die van de andere studenten.
 
-Hetgeen wat ik wil testen is...
+## Voorbereiding test
+Hetgeen wat ik wil testen is of Darice voorkeur heeft voor bepaalde schermen en die graag ziet. Natuurlijk bied ik haar (voor haar) "rare" designs aan, maar dat is alleen maar om haar van dat UI-Guidelines pad af te halen.
 
-### Screenshots van het product
-xxx
-<img src="img/test3/app-1.png" width="600px">
-<img src="img/test3/app-2.png" width="600px">
-<img src="img/test3/app-3.png" width="600px">
-
-## Voorbereiding
-Bij deze test wil ik erachter komen of Darice...
-
-### Testvragen
-
-1. lorem
-
-### Aannames
-
-- lorem
 
 ## Testresultaten
 1. Nadruk
-- de 1e
+>_De 1e vind ik het mooist en duidelijkst. Die is straight to te point._
 
 2. Sound
-- Middelste prefeer ik
-- Ander geluid, uit scherm, dan omschrijven
-- Het is duidelijk dat het een high five is (dat ziet ze), dus dat hoef je niet nog meer uit te drukken
-- Less = more, dus niet te vol met tekst doen
-- Cchtergrond muziek WEL
+> _De middelste prefeer ik. Ik zou wel als er ander geluid is, dat niet op het scherm te zien is, dat je dat dan wel omschrijft in de CC. Het is nu duidelijk dat het een high five is, dus dat hoef je niet nog eens uit te drukken. Denk aan het principe LESS = MORE. Achtergrondmuziek wil ik wel horen._
 
 3. Muziek 
-- Bovenste 2 vind ik nice (bovenaan)
-- Maar ik vind de gradient niet iets toevogen en het maakt het veel te druk, want ik wil dat het rustig blijft. Niet te drukke kleuren. Dus mijn voorkeur gaat naar de 1e. (**ITERATIE OP DOEN WNR ER OOK TEKST EN SOUND BIJ IS**)
-- Wanneer ook gepraat wordt, dan wil ik dat de muziek-CC en tekst dicht bij elkaar onderaan staan
+> _De bovenste 2 vind ik erg nice. Maar ik vind dat de gradient niet iets toevoegt en het maakt het veel te druk, want ik wil dat het rustig blijft. Dus mijn voorkeur gaat uit naar de 1e. Ook wanneer er gepraat wordt, wil ik dat de muziek en tekst dicht bij elkaar staan_
+**ITERATIE OP DOEN WNR ER OOK TEKST EN SOUND BIJ MUZIEK IS**
 
 4. Equalizer
--  De eerste is mijn keuze; omdat alles van laag naar boven komt. Voor mij het meest duidelijk en fijnst.
+> _De 1e gaat mijn voorkeur naar uit, omdat alles onderaan is uitgelijnd en het volume gaat van laag naar hoog. Dus die vind ik het meest duidelijk en fijn. De rode achtergrondkleur heeft Darice overigens niks over gezegd, maar ze heeft wel gezegd dat ze hem fijn vindt._
 
 <details>
 <summary>Handige aantekeningen tijdens testmoment van groep Darice</summary>
@@ -144,38 +110,44 @@ Bij deze test wil ik erachter komen of Darice...
 </details>
 
 
-***INZICHT:***
+### Inzichten
 - Sound over muziek heen. Hoe visualiseren?
-- Stilte verwerken. nee., wnat ze ziet, en dan wil ze niks onteovings hebben. **Discussie noteren**
-- gaat volgens richtlijnen, UI guidelines, en daarom is het "goed".
-conclusie: kleuren werken dus toch niet.
-- Verschil tussen dit en dit, dan uiteindelijk _DIT_
-- eigen ingeving ook goed --> goed kijken naar hoe ze bij andere reageerde. --> zelf keuze maken
-- lorem (van andere tests?)
+- Stilte verwerken. Nee, want ze ziet en dan wil ze niks onnodigs extra zien. Darice weet zelf als er een stilte is in de film. Daarbij hoeft ze niet nog een illustratie of iets om aan te duiden dat er een stilte is.
+- Gaat volgens richtlijnen, UI guidelines, en daarom is het "goed".
+- Eigen ingeving is ook goed zegt Darice --> Dan moet ik goed kijken naar hoe ze bij andere reageerde en dan zelf een keuze maken
+- Prioritse identity --> Ze had de illustratie bij bepaalde schermen niet verwacht die zoudenmoeten dienen als associatie van het gevoel/emotie van de film.
 
 ### Conclusies
 Darice houdt erg van minimalistisch design. Less is more is dan ook een principe waar zij volledig achter staat. Daardoor is het moeilijk om af te wijken van haar verwachtingen en verlangens als gebruiker. Het principe **Ignore conventions** valt hier dan ook niet na te leven, hoe vaak ik dat ook geprobeerd heb. Darice heeft bepaalde verwachtingen en ik vind dat je daar als ontwerper alles aan moet doen en alles aanreiken wat betreft dat niet in haar verwachtingen valt. Als dit getest is en het werkt ècht niet, dan kun je er inderdaad voor kiezen om voor haar smaak te gaan. Dat is wat je noemt ***Tailor Made***, als je het mij vraagt.
 
 Door de goede feedback die Darice gaf bij mijn test, maar ook bij de andere tests, ben ik op een aantal punten komen die van belang zijn voor het eindproduct, namelijk:
 
-- Tekst moet bij elkaar staan
-(- Dark mode, vorige keer)
+- Closed Captions moeten bij elkaar staan, anders moet ik heen en weer over het scherm bewegen met mijn hoofd.
 - Geen visualisatie weergeven wanneer ze ziet wat er daadwerkelijk gebeurt (zoals een high-five)
--loremmm
-1
+- kleuren werken dus toch niet
+- Niet te veel kleuren in het design gebruiken, anders ziet ze het overzicht niet meer
+- Ze vindt het fijn dat iedere spreker een andere kleur heeft
+
+
 2. schetsen!
 3. documentenr menign/fb verwerkt
 4. Aan de slag met VTT maken en editten
-5. Video maken in iMovie en inladen in browser html
-
-
+(5. Video maken in iMovie en inladen in browser html)
 
 #### Ideeën
-- 
+1. nadruk
+2. sound
+3. muziek --> de muzikenootjes van boven naar beneden of weglaten; voegen weinig toe. noot staat er al (rechtsonder).
+--> wanneer er tekst en sound bij komt. Dus de CC van het liedje naar rechts. Dan de CC vd tekst gwn als altijd in het midden en sound komt dan ook gwn bij de tekst. Dat is het meest makkelijk lezen, vind Darice. Zie schets
+
+<img src="img/test3/new-music.JPG" width="500px" />
+4. eq
 
 ## Plan volgende week (26/04) - Final
 Dit ga ik doen:
+- De laatste ideeën verwerken
+- Het prototype bouwen ahdv WebVTT
 
 ### Schetsen ideeën
 
-_[Lees hier](https://github.com/ralfz123/human-centered-design-2021/wiki/Final#proces) hoe ik dit heb aangepakt_
+<!-- _[Lees hier](https://github.com/ralfz123/human-centered-design-2021/wiki/Final#proces) hoe ik dit heb aangepakt_ -->
