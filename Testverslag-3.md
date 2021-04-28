@@ -145,9 +145,11 @@ Ze vond het lekker duidelijk om alleen de tekst van wat er gebeurt qua geluid we
 De muzieknootjes die bovenin stonden weglaten, want ze voegen weinig toe. Overigens staat er al een muzieknoot (rechtsonder) die een duidelijke indicatie is van muziek.
 
 ##### Tekst en sound bij elkaar
---> wanneer er tekst en sound bij komt. Dus de CC van het liedje naar rechts. Dan de CC vd tekst gwn als altijd in het midden en sound komt dan ook gwn bij de tekst. Dat is het meest makkelijk lezen, vind Darice. Zie schets
+Wanneer er tekst en sound bij komt. Dus de CC van het liedje naar rechts. Dan de CC vd tekst gwn als altijd in het midden en sound komt dan ook gwn bij de tekst. Dat is het meest makkelijk lezen, vind Darice. Zie schets
 
 <img src="img/test3/new-music.JPG" width="500px" />
+
+_(Dit heb ik uitgewerkt in het prototype, zie [Final](ttps://github.com/ralfz123/human-centered-design-2021/wiki/Final#proces))_ 
 
 ##### 4. Equalizer
 Zo laten, ze was hier super tevreden mee.
@@ -157,6 +159,4 @@ Dit ga ik doen:
 - De laatste ideeën verwerken
 - Het prototype bouwen ahdv WebVTT
 
-<!-- ### Schetsen ideeën -->
-
-<!-- _[Lees hier](https://github.com/ralfz123/human-centered-design-2021/wiki/Final#proces) hoe ik dit heb aangepakt_ -->
+_[Lees hier](https://github.com/ralfz123/human-centered-design-2021/wiki/Final#proces) hoe ik dit heb aangepakt_
