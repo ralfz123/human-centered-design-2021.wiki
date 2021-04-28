@@ -10,5 +10,6 @@ Hierin staan alle testverslagen en iteratieslagen vermeld. Ik heb het verteld in
 - [Testverslag 2](https://github.com/ralfz123/human-centered-design-2021/wiki/Testverslag-2)
 - [Testverslag 3](https://github.com/ralfz123/human-centered-design-2021/wiki/Testverslag-3)
 - [Final](https://github.com/ralfz123/human-centered-design-2021/wiki/Final)
+- [Do's & Don'ts](https://github.com/ralfz123/human-centered-design-2021/wiki/Do's-&-Don'ts)
 
 <img src="img/not-hearing.png" width="200px" />
