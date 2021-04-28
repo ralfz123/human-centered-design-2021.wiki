@@ -9,7 +9,8 @@
 
 # Proces
 Wat heb ik gedaan vaaaf test3 tot eindbeoordeling?
-"Dit stukje van het concept" --> getest, werd niks. dit erbij gedaan, test. werkt wel!
+
+
 ## Opdracht
 
 ## User scenario
@@ -47,6 +48,8 @@ Darice houdt erg van minimalistisch design. Less Is More is dan ook een principe
 ### Add Nonsense
 Zowel elke designer maakt wel is mee dat hij vol zit met ideeën voor een product, maar dat hij/zij ze laat zitten en niet in het product verwerkt omdat ze een beetje "anders zijn dan de rest". Misschien vindt de gebruiker het wel helemaal niks? Misschien gaat de gebruiker mijn product niet meer gebruiken dan? De essentie bij deze opdracht is dan dat je **juist** gebruik moet maken van deze ideeën. Want je kan deze ideeën dan testen op de testpersoon om te kijken of ze wel echt werken of juist niet. Als gevolg kunnen hier interessante concepten uit rollen.
 
+### Toepassing
+
 Bij Darice was dit erg moeilijk, omdat zij graag de UI Guidelines wil volgen en daarbij horen geen nonsense dingen. Tevens hield ze van minimalistisch design, dus overbodige dingen in het scherm moest ik meteen schrappen.
 
 
@@ -58,3 +61,7 @@ Bovendien hebben we echt geleerd nog beter te testen. We wisten natuurlijk wat t
 Ook was het moeilijk om voor Darice een (out-of-the-box) concept te creëren, omdat zij zelf ook een designer en developer is en ze weet heel goed wat zij wil. Haar feedback was meestal al een richting die zij ons gaf om op te gaan en zo was het voor ons moeilijk om een eigen richting te kiezen.
 
 Hoewel ik het een intensief project vind, vind ik het ook zeer interessant en ik heb echt geleerd nog beter te testen. Ik vond het ook leuk om echt voor één persoon een product te maken, want ik kon me dan zo goed focussen op wat die _ene_ persoon wilde.
+
+
+BONUS : darkmode (nonsense?)
+- play/pause buttons

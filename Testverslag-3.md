@@ -141,12 +141,15 @@ Ze vond het erg fijn dat de spreker een kleur heeft en dat de nadruk van harde w
 Ze vond het lekker duidelijk om alleen de tekst van wat er gebeurt qua geluid weer te geven. Dus ik ga hier niks meer aan doen.
 
 ##### 3. muziek
---> de muzikenootjes van boven naar beneden of weglaten; voegen weinig toe. noot staat er al (rechtsonder).
+##### Muzieknootjes rechtsboven
+De muzieknootjes die bovenin stonden weglaten, want ze voegen weinig toe. Overigens staat er al een muzieknoot (rechtsonder) die een duidelijke indicatie is van muziek.
+
+##### Tekst en sound bij elkaar
 --> wanneer er tekst en sound bij komt. Dus de CC van het liedje naar rechts. Dan de CC vd tekst gwn als altijd in het midden en sound komt dan ook gwn bij de tekst. Dat is het meest makkelijk lezen, vind Darice. Zie schets
 
 <img src="img/test3/new-music.JPG" width="500px" />
 
-##### 4. eq
+##### 4. Equalizer
 Zo laten, ze was hier super tevreden mee.
 
 ## Plan volgende week (26/04) - Final
