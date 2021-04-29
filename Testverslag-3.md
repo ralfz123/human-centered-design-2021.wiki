@@ -40,22 +40,22 @@ Hetgeen wat ik wil testen is of Darice voorkeur heeft voor bepaalde schermen en 
 
 
 ## Testresultaten
-1. Nadruk
+1. Nadruk van woorden
 >_De 1e vind ik het mooist en duidelijkst. Die is straight to te point._
 
-2. Sound
+2. Geluiden
 > _De middelste prefeer ik. Ik zou wel als er ander geluid is, dat niet op het scherm te zien is, dat je dat dan wel omschrijft in de CC. Het is nu duidelijk dat het een high five is, dus dat hoef je niet nog eens uit te drukken. Denk aan het principe LESS = MORE. Achtergrondmuziek wil ik wel horen._
 
 3. Muziek 
 > _De bovenste 2 vind ik erg nice. Maar ik vind dat de gradient niet iets toevoegt en het maakt het veel te druk, want ik wil dat het rustig blijft. Dus mijn voorkeur gaat uit naar de 1e. Ook wanneer er gepraat wordt, wil ik dat de muziek en tekst dicht bij elkaar staan_
-**ITERATIE OP DOEN WNR ER OOK TEKST EN SOUND BIJ MUZIEK IS**
 
 4. Equalizer
 > _De 1e gaat mijn voorkeur naar uit, omdat alles onderaan is uitgelijnd en het volume gaat van laag naar hoog. Dus die vind ik het meest duidelijk en fijn. De rode achtergrondkleur heeft Darice overigens niks over gezegd, maar ze heeft wel gezegd dat ze hem fijn vindt._
 
 <details>
-<summary>Handige aantekeningen tijdens testmoment van groep Darice</summary>
-1. Merlijn
+<summary><i>Handige aantekeningen tijdens testmoment van groep Darice</i></summary>
+1. Merlijn  
+
 - Onder en boven at same time, is erg lastig
 - mijn blik is beneden
 - roze --> sarcast. --> snap niet. **Legenda??
@@ -111,11 +111,10 @@ Hetgeen wat ik wil testen is of Darice voorkeur heeft voor bepaalde schermen en 
 
 
 ### Inzichten
-- Sound over muziek heen. Hoe visualiseren?
+- Geluiden over muziek heen. Hoe visualiseren?
 - Stilte verwerken. Nee, want ze ziet en dan wil ze niks onnodigs extra zien. Darice weet zelf als er een stilte is in de film. Daarbij hoeft ze niet nog een illustratie of iets om aan te duiden dat er een stilte is.
 - Gaat volgens richtlijnen, UI guidelines, en daarom is het "goed".
-- Eigen ingeving is ook goed zegt Darice --> Dan moet ik goed kijken naar hoe ze bij andere reageerde en dan zelf een keuze maken
-- Prioritse identity --> Ze had de illustratie bij bepaalde schermen niet verwacht die zoudenmoeten dienen als associatie van het gevoel/emotie van de film.
+- Prioritse identity --> Ze had de illustratie bij bepaalde schermen niet verwacht die zouden moeten dienen als associatie van het gevoel/emotie van de film.
 
 ### Conclusies
 Darice houdt erg van minimalistisch design. Less is more is dan ook een principe waar zij volledig achter staat. Daardoor is het moeilijk om af te wijken van haar verwachtingen en verlangens als gebruiker. Het principe **Ignore conventions** valt hier dan ook niet na te leven, hoe vaak ik dat ook geprobeerd heb. Darice heeft bepaalde verwachtingen en ik vind dat je daar als ontwerper alles aan moet doen en alles aanreiken wat betreft dat niet in haar verwachtingen valt. Als dit getest is en het werkt ècht niet, dan kun je er inderdaad voor kiezen om voor haar smaak te gaan. Dat is wat je noemt ***Tailor Made***, als je het mij vraagt.
@@ -129,12 +128,12 @@ Door de goede feedback die Darice gaf bij mijn test, maar ook bij de andere test
 - Ze vindt het fijn dat iedere spreker een andere kleur heeft
 
 #### Ideeën
-##### 1. nadruk
+##### 1. Nadruk van woorden
 Ze vond het erg fijn dat de spreker een kleur heeft en dat de nadruk van harde woorden vetgedrukt is. Dit laat ik dus zo.
-##### 2. sound
+##### 2. Geluiden
 Ze vond het lekker duidelijk om alleen de tekst van wat er gebeurt qua geluid weer te geven. Dus ik ga hier niks meer aan doen.
 
-##### 3. muziek
+##### 3. Muziek
 ##### Muzieknootjes rechtsboven
 De muzieknootjes die bovenin stonden weglaten, want ze voegen weinig toe. Overigens staat er al een muzieknoot (rechtsonder) die een duidelijke indicatie is van muziek.
 
