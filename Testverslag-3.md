@@ -128,12 +128,6 @@ Door de goede feedback die Darice gaf bij mijn test, maar ook bij de andere test
 - Niet te veel kleuren in het design gebruiken, anders ziet ze het overzicht niet meer
 - Ze vindt het fijn dat iedere spreker een andere kleur heeft
 
-
-2. schetsen!
-3. documentenr menign/fb verwerkt
-4. Aan de slag met VTT maken en editten
-(5. Video maken in iMovie en inladen in browser html)
-
 #### Ideeën
 ##### 1. nadruk
 Ze vond het erg fijn dat de spreker een kleur heeft en dat de nadruk van harde woorden vetgedrukt is. Dit laat ik dus zo.
@@ -145,7 +139,7 @@ Ze vond het lekker duidelijk om alleen de tekst van wat er gebeurt qua geluid we
 De muzieknootjes die bovenin stonden weglaten, want ze voegen weinig toe. Overigens staat er al een muzieknoot (rechtsonder) die een duidelijke indicatie is van muziek.
 
 ##### Tekst en sound bij elkaar
-Wanneer er tekst en sound bij komt. Dus de CC van het liedje naar rechts. Dan de CC vd tekst gwn als altijd in het midden en sound komt dan ook gwn bij de tekst. Dat is het meest makkelijk lezen, vind Darice. Zie schets
+Wanneer er tekst en sound bij komt. Dus de CC van het liedje naar rechts. Dan de CC van de tekst gewoon als altijd in het midden en sound komt dan ook gewoon bij de tekst. Dat is het meest makkelijk lezen, vind Darice. Zie schets:
 
 <img src="img/test3/new-music.JPG" width="500px" />
 
